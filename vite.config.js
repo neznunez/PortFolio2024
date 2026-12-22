@@ -40,7 +40,7 @@ export default defineConfig({
   server: {
     port: 5173,
     open: true,
-    host: true,
+    host: 'localhost',
     proxy: {
       '/fb-storage': {
         target: 'https://firebasestorage.googleapis.com',
